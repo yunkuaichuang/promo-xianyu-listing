@@ -49,3 +49,7 @@ Copy `SKILL.md` into your AI assistant's skills directory, or paste its contents
 ## License
 
 Apache-2.0
+
+---
+
+Part of the open skill library maintained at [yunkuaichuang.com](https://yunkuaichuang.com?utm_source=github&utm_medium=readme&utm_campaign=promo-xianyu-listing).
